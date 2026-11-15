@@ -81,8 +81,6 @@ industry-talk-creative-thinking/
 
 **Group Code:** S03-G7
 
-Copy this table into your report or GitHub README and fill it in as you work. Record every search, AI prompt and task.
-
 | No | Date | Member | Task | Source / Search / AI Prompt Used | Output / GitHub Link |
 |----|------|--------|------|----------------------------------|----------------------|
 | 1 | | | | | |
