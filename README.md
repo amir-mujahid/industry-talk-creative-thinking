@@ -98,8 +98,7 @@ industry-talk-creative-thinking/
 
 ## 8. GitHub Project Board
 
-- **Repository:** [Repository URL]
-- **Project Board:** [Project Board URL]
+- **Repository:** [industry-talk-creative-thinking](https://github.com/amir-mujahid/industry-talk-creative-thinking)
 
 ## 9. Final Deliverable
 
