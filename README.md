@@ -89,9 +89,9 @@ industry-talk-creative-thinking/
 | 4 | 12/11/2026|Jia Xuan|Research|Searched for the meaning of Scientific Thinking| scientific-thinking.md|
 | 5 | 12/11/2026|Jia Xuan |Research |Searched for the characteristics and importance of Scientific Thinking | scientific-thinking.md|
 | 6 |12/11/2026 |Jia Xuan |AI Assistance	 |	Asked AI to explain the application of Scientific Thinking in Computer Science. |scientific-thinking.md |
-| 7 | | | | | |
-| 8 | | | | | |
-| 9 | | | | | |
+| 7 | 14//11/2026 |Siti |Research |Searched for the introduction and definition of critical thinking using Google Scholar | critical.md |
+| 8 | 14/11/2026 |Siti |Research |Searched for the characteristic of the critical thinking using Google Scholar | critical.md |
+| 9 | 14/11/2026 |Siti |AI Assisstance |Used Gemini to refine the summarised the introduction and key points of Critical thinking from research articles |critical-thiking.md |
 | 10 | | | | | |
 
 ---
