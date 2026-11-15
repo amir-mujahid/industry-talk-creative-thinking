@@ -83,12 +83,12 @@ industry-talk-creative-thinking/
 
 | No | Date | Member | Task | Source / Search / AI Prompt Used | Output / GitHub Link |
 |----|------|--------|------|----------------------------------|----------------------|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-| 6 | | | | | |
+| 1 |11/11/2026 |Jia Xuan |Research |Searched for the meaning of Mathematical Thinking | mathematical-thinking.md|
+| 2 |11/11/2026| Jia Xuan| Research| Searched for the characteristics and importance of Mathematical Thinking|mathematical-thinking.md |
+| 3 |11/11/2026|Jia Xuan|AI Assistance|Asked AI to explain how Mathematical Thinking is used in Data Engineering |mathematical-thinking.md |
+| 4 | 12/11/2026|Jia Xuan|Research|Searched for the meaning of Scientific Thinking| scientific-thinking.md|
+| 5 | 12/11/2026|Jia Xuan |Research |Searched for the characteristics and importance of Scientific Thinking | scientific-thinking.md|
+| 6 |12/11/2026 |Jia Xuan |AI Assistance	 |	Asked AI to explain the application of Scientific Thinking in Computer Science. |scientific-thinking.md |
 | 7 | | | | | |
 | 8 | | | | | |
 | 9 | | | | | |
