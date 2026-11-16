@@ -92,7 +92,14 @@ industry-talk-creative-thinking/
 | 7 | 14//11/2026 |Siti |Research |Searched for the introduction and definition of critical thinking using Google Scholar | critical-thinking.md |
 | 8 | 14/11/2026 |Siti |Research |Searched for the characteristic of the critical thinking using Google Scholar | critical-thinking.md |
 | 9 | 14/11/2026 |Siti |AI Assisstance |Used Gemini to refine the summarised the introduction and key points of Critical thinking from research articles |critical-thinking.md |
-| 10 | | | | | |
+| 10 |16/11/2026 |Jia Xuan | Writing| 	Prepared and write the content for Mathematical Thinking and Scientific Thinking| Report |
+| 11 |16/11/2026 |Jia Xuan |	Writing | Speaker Experience| Report |
+| 12 |16/11/2026 | Jia Xuan| 	Writing|  Personal Reflection|Report and individual-reflections.md |
+| 13 |16/11/2026 | | | | |
+| 14 |16/11/2026 | | | | |
+| 15 |16/11/2026 | | | | |
+| 16 |16/11/2026 | | | | |
+| 17 |16/11/2026 | | | | |
 
 ---
 
