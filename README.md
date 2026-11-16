@@ -19,10 +19,10 @@ It documents our research, academic references, individual contributions, task d
 
 | No. | Name | Matric Number | Role |
 |---|---|---|---|
-| 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | |
-| 2 | Seah Jia Xuan | A26CS0364 | |
-| 3 | Nur Amni Najiha binti Nor Hizam | | |
-| 4 | Siti Nuraishah binti Mohd Hatta | A26CS0377 | |
+| 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | Group Leader |
+| 2 | Seah Jia Xuan | A26CS0364 | Member |
+| 3 | Nur Amni Najiha binti Nor Hizam | | Member |
+| 4 | Siti Nuraishah binti Mohd Hatta | A26CS0377 | Member |
 
 ## 4. Research Topics
 
@@ -83,23 +83,30 @@ industry-talk-creative-thinking/
 
 | No | Date | Member | Task | Source / Search / AI Prompt Used | Output / GitHub Link |
 |----|------|--------|------|----------------------------------|----------------------|
-| 1 |11/11/2026 |Jia Xuan |Research |Searched for the meaning of Mathematical Thinking | mathematical-thinking.md|
-| 2 |11/11/2026| Jia Xuan| Research| Searched for the characteristics and importance of Mathematical Thinking|mathematical-thinking.md |
-| 3 |11/11/2026|Jia Xuan|AI Assistance|Asked AI to explain how Mathematical Thinking is used in Data Engineering |mathematical-thinking.md |
-| 4 | 12/11/2026|Jia Xuan|Research|Searched for the meaning of Scientific Thinking| scientific-thinking.md|
-| 5 | 12/11/2026|Jia Xuan |Research |Searched for the characteristics and importance of Scientific Thinking | scientific-thinking.md|
-| 6 |12/11/2026 |Jia Xuan |AI Assistance	 |	Asked AI to explain the application of Scientific Thinking in Computer Science. |scientific-thinking.md |
-| 7 | 14//11/2026 |Siti |Research |Searched for the introduction and definition of critical thinking using Google Scholar | critical-thinking.md |
-| 8 | 14/11/2026 |Siti |Research |Searched for the characteristic of the critical thinking using Google Scholar | critical-thinking.md |
-| 9 | 14/11/2026 |Siti |AI Assisstance |Used Gemini to refine the summarised the introduction and key points of Critical thinking from research articles |critical-thinking.md |
-| 10 |16/11/2026 |Jia Xuan | Writing| 	Prepared and write the content for Mathematical Thinking and Scientific Thinking| Report |
-| 11 |16/11/2026 |Jia Xuan |	Writing | Speaker Experience| Report |
-| 12 |16/11/2026 | Jia Xuan| 	Writing|  Personal Reflection|Report and individual-reflections.md |
-| 13 |16/11/2026 | | | | |
-| 14 |16/11/2026 | | | | |
-| 15 |16/11/2026 | | | | |
-| 16 |16/11/2026 | | | | |
-| 17 |16/11/2026 | | | | |
+| 1 | 11/11/2026 | Amir | Repository Setup | Created GitHub repository and initialized project folder structure (`documentation/`, `references/`, `report/`, `research/`) | industry-talk-creative-thinking |
+| 2 | 11/11/2026 | Amir | Project Planning | Wrote project overview, assignment details, research topics, and 7-step group collaboration workflow | README.md |
+| 3 | 11/11/2026 | Amir | Task Distribution | Planned and distributed research topics and deliverables among all four group members | task-distribution.md, member-contributions.md |
+| 4 | 11/11/2026 | Amir | Template Creation | Created standardized Markdown section templates for all 6 research topic files | research/*.md |
+| 5 | 11/11/2026 | Amir | Template Creation | Created structured templates for individual 3-year reflections and Harvard references | individual-reflections.md, references.md |
+| 6 | 11/11/2026 | Amir | Activity Tracking Setup | Created initial log templates for tracking AI prompts, research sources, and GitHub activities | documentation/ |
+| 7 |11/11/2026 |Jia Xuan |Research |Searched for the meaning of Mathematical Thinking | mathematical-thinking.md|
+| 8 |11/11/2026| Jia Xuan| Research| Searched for the characteristics and importance of Mathematical Thinking|mathematical-thinking.md |
+| 9 |11/11/2026|Jia Xuan|AI Assistance|Asked AI to explain how Mathematical Thinking is used in Data Engineering |mathematical-thinking.md |
+| 10 | 12/11/2026|Jia Xuan|Research|Searched for the meaning of Scientific Thinking| scientific-thinking.md|
+| 11 | 12/11/2026|Jia Xuan |Research |Searched for the characteristics and importance of Scientific Thinking | scientific-thinking.md|
+| 12 |12/11/2026 |Jia Xuan |AI Assistance	 |	Asked AI to explain the application of Scientific Thinking in Computer Science. |scientific-thinking.md |
+| 13 | 14//11/2026 |Siti |Research |Searched for the introduction and definition of critical thinking using Google Scholar | critical-thinking.md |
+| 14 | 14/11/2026 |Siti |Research |Searched for the characteristic of the critical thinking using Google Scholar | critical-thinking.md |
+| 15 | 14/11/2026 |Siti |AI Assisstance |Used Gemini to refine the summarised the introduction and key points of Critical thinking from research articles |critical-thinking.md |
+| 16 | 15/11/2026 | Amir | Repository Restructuring | Consolidated separate log files into the centralized Log Activity table in README and linked GitHub Project Board URL | README.md |
+| 17 |16/11/2026 |Jia Xuan | Writing| 	Prepared and write the content for Mathematical Thinking and Scientific Thinking| Report |
+| 18 |16/11/2026 |Jia Xuan |	Writing | Speaker Experience| Report |
+| 19 |16/11/2026 | Jia Xuan| 	Writing|  Personal Reflection|Report and individual-reflections.md |
+| 20 | 16/11/2026 | Amir | Research | Searched for the definition and cognitive components of Higher-Order Thinking Skills (HOTS) based on Revised Bloom's Taxonomy | hots-computer-science-data-engineering.md |
+| 21 | 16/11/2026 | Amir | Research | Searched for academic literature on Computational Thinking and applying HOTS in Computer Science and Data Engineering | hots-computer-science-data-engineering.md |
+| 22 | 16/11/2026 | Amir | AI Assistance | Used AI to review academic style guidelines and paraphrase references into concise academic paragraphs for HOTS and CS/DE applications | hots-computer-science-data-engineering.md |
+| 23 | 16/11/2026 | Amir | Writing | Prepared and wrote the content for Higher-Order Thinking Skills (HOTS) and Applying HOTS in Computer Science and Data Engineering | Report and hots-computer-science-data-engineering.md |
+| 24 |16/11/2026 | | | | |
 
 ---
 
