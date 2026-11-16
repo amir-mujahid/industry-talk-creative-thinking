@@ -4,20 +4,35 @@
 ## Member 1 - amir
 
 ### 1. Personal Reflection on the Industry Talk
+Attending Dr. Zahari Othman's talk on Creative Thinking gave me a quiet moment to pause and look at how I work. Through my work at Weir and building Cogniv, I have always liked planning properly before starting anything, from system structure to documentation. Even so, listening to Dr. Zahari reminded me that good planning is not just about organizing tasks or writing neat code. It also takes patience to question my own ideas, look at a problem from another angle, and think carefully before deciding. As a first-year student at UTM, this talk made me feel more motivated to keep growing not only in technical skills, but also in how I think and lead a team.
 
 ### 2. Knowledge and Skills Gained
+The session sharpened my understanding of how different thinking skills support one another:
+
+- **Creative Thinking:** Looking beyond the first workable solution to come up with better ideas.
+- **Critical Thinking:** Checking assumptions and weighing pros and cons before making a decision.
+- **Mathematical and Scientific Thinking:** Using logic, patterns, testing, and real evidence to prove whether an idea actually works.
+- **Higher-Order Thinking Skills (HOTS):** Moving from just understanding a topic to analyzing problems deeply, evaluating options, and creating useful solutions.
 
 ### 3. Application to Computer Science and Data Engineering
+In Computer Science and Data Engineering, one small mistake in early thinking can affect the whole system later. At Weir, working on internal software workflows and data processing taught me how important it is to test ideas carefully before building. In Cogniv, organizing student notes, schedules, and data also depends on understanding what users actually need. These thinking skills help me connect what I learn in class with real software and data problems.
 
 ### 4. Three-Year Personal Development Plan
 
 #### Year 1
+Build a strong base in my Year 1 courses, including Computer System and Organization (`SCSC1013`), Fundamental Programming Concepts (`SCSE1013`), Discrete Structure (`SCSS1013`), Introduction to Cloud Computing (`SCST1053`), and Data Engineering Ecosystem (`SCST1133`). I also want to become a more supportive group leader and keep improving my teamwork and problem-solving skills.
 
 #### Year 2
+Strengthen my skills in databases, cloud systems, and data processing while continuing to improve Cogniv and take on harder technical projects with my coursemates.
 
 #### Year 3
+Gain deeper industry experience through an internship in data engineering and complete a meaningful final-year project that solves a real-world data problem.
 
 ### 5. Expected Career Goals
+After graduating, I hope to work as a Data Engineer or Software Engineer building reliable data systems and useful products like Cogniv that genuinely help people in their daily work and studies.
+
+### 6. Report
+Working at Weir and building Cogniv taught me to plan carefully before I start coding. Listening to Dr. Zahari Othman reminded me that good engineering also needs creative, critical, and higher order thinking so I can question my own ideas and lead others better. Over the next three years at UTM, I want to build a strong foundation in programming, discrete structure, cloud computing, and data engineering in Year 1, grow through harder data projects in Year 2, and complete an industry internship in Year 3 to become a reliable Data Engineer.
 
 ---
 

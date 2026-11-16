@@ -106,7 +106,8 @@ industry-talk-creative-thinking/
 | 21 | 16/11/2026 | Amir | Research | Searched for academic literature on Computational Thinking and applying HOTS in Computer Science and Data Engineering | hots-computer-science-data-engineering.md |
 | 22 | 16/11/2026 | Amir | AI Assistance | Used AI to review academic style guidelines and paraphrase references into concise academic paragraphs for HOTS and CS/DE applications | hots-computer-science-data-engineering.md |
 | 23 | 16/11/2026 | Amir | Writing | Prepared and wrote the content for Higher-Order Thinking Skills (HOTS) and Applying HOTS in Computer Science and Data Engineering | Report and hots-computer-science-data-engineering.md |
-| 24 |16/11/2026 | | | | |
+| 24 | 17/11/2026 | Amir | Writing | Personal Reflection | Report and individual-reflections.md |
+| 25 | 17/11/2026 | | | | |
 
 ---
 
