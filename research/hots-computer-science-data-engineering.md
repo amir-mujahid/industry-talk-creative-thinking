@@ -1,7 +1,7 @@
 # Higher-Order Thinking Skills (HOTS)
 
 ## 1. Introduction to HOTS
-Higher-Order Thinking Skills (HOTS) represent advanced cognitive capabilities that extend beyond rote memorization and basic factual recall. In higher education and technical professions, HOTS enable individuals to process complex information, solve unstructured problems, and generate innovative solutions. Within Computer Science and Data Engineering, these skills form the cognitive foundation for software architecture, algorithmic problem-solving, and large-scale data processing (Anderson and Krathwohl, 2001; Wing, 2006).
+Higher-Order Thinking Skills (HOTS) represent advanced cognitive capabilities that extend beyond rote memorization and basic factual recall. In higher education and technical professions, HOTS enable individuals to process complex information, solve unstructured problems, and generate innovative solutions. Within Computer Science and Data Engineering, these skills form the cognitive foundation for system design, algorithmic problem-solving, and real-time data pipelines (Anderson and Krathwohl, 2001; Wing, 2006; Jiang *et al.*, 2022).
 
 ## 2. Definition of HOTS
 Higher-Order Thinking Skills (HOTS) are defined as cognitive processes situated at the upper tiers of Bloom's Revised Taxonomy, specifically encompassing analyzing, evaluating, and creating (Anderson and Krathwohl, 2001). Rather than merely remembering or restating existing knowledge, HOTS require learners and practitioners to reorganize information, examine structural relationships, make criteria-based judgments, and synthesize components into coherent new structures (Anderson and Krathwohl, 2001).
@@ -18,24 +18,24 @@ Evaluating refers to making judgments based on explicit criteria and standards t
 Creating sits at the pinnacle of the revised cognitive taxonomy and involves putting elements together to form a coherent or functional whole. This process comprises generating alternative hypotheses, planning a systematic design method, and producing an original product, model, or system architecture (Anderson and Krathwohl, 2001).
 
 ## 4. Application of HOTS in Computer Science
-In Computer Science, HOTS are operationalized through computational thinking, which draws on fundamental computing concepts to formulate problems and design systems at multiple levels of abstraction (Wing, 2006).
-- **Analyzing:** Decomposing complex software requirements into modular components, isolating root causes during debugging, and identifying algorithmic bottlenecks.
-- **Evaluating:** Assessing time and space complexity trade-offs (such as comparing sorting or graph traversal algorithms), verifying system security, and reviewing code quality against software engineering standards.
-- **Creating:** Designing novel algorithms, architecting distributed software systems, and developing automated abstractions that scale across diverse hardware constraints (Wing, 2006).
+In Computer Science, HOTS are operationalized through computational thinking, which draws on fundamental computing concepts to solve problems and design systems at multiple levels of abstraction (Wing, 2006).
+- **Analyzing:** Decomposing large, complex tasks into manageable parts, choosing appropriate representations, and searching massive datasets for patterns (Wing, 2006).
+- **Evaluating:** Judging programs for correctness, efficiency, simplicity, and elegance, while making trade-offs between time and space, processing power and storage capacity, and worst-case error recovery (Wing, 2006).
+- **Creating:** Designing large complex systems with modularization, redundancy, and abstractions that operate safely within machine resource constraints (Wing, 2006).
 
 ## 5. Application of HOTS in Data Engineering
-In Data Engineering, HOTS govern the end-to-end lifecycle of data infrastructure, from raw data ingestion to curated analytical delivery (Wing, 2006).
-- **Analyzing:** Profiling heterogeneous datasets to detect schema drift, missing values, anomalies, and underlying relational patterns across distributed data sources.
-- **Evaluating:** Benchmarking batch and stream processing frameworks, validating data integrity and governance compliance, and evaluating trade-offs between latency, throughput, and fault tolerance.
-- **Creating:** Architecting scalable Extract, Transform, and Load (ETL) or Extract, Load, and Transform (ELT) pipelines, designing data warehouse schemas, and constructing automated data quality monitoring frameworks (Wing, 2006).
+In Data Engineering, HOTS are applied when designing real-time data pipelines that process rapidly evolving transaction data (Jiang *et al.*, 2022).
+- **Analyzing:** Inspecting dynamic transaction graphs and stream updates to distinguish benign user activity from suspicious fraudulent communities (Jiang *et al.*, 2022).
+- **Evaluating:** Measuring response latency, queueing time, worst-case accuracy guarantees, and fraud prevention ratios against real-time industry requirements such as sub-100-millisecond detection (Jiang *et al.*, 2022).
+- **Creating:** Building incremental processing frameworks, batch update mechanisms, and customizable developer APIs that speed up detection without recomputing entire datasets from scratch (Jiang *et al.*, 2022).
 
 ## 6. Real-Life Applications
 
 ### 6.1 Computer Science
-In real-world software engineering, HOTS are applied when developing cybersecurity intrusion detection systems and cloud-native microservices. Engineers analyze network traffic patterns to distinguish malicious payloads from normal requests, evaluate cryptographic protocols against latency and security standards, and create resilient, auto-scaling cloud architectures that maintain high availability under fluctuating user demand (Wing, 2006).
+In real-world computing systems, computational thinking supports reliable and secure designs. Examples include telephone networks that continue operating during power outages through redundancy and independence of failure, CAPTCHA mechanisms that exploit hard artificial intelligence problems to distinguish humans from automated bots, and multi-server performance modeling used in queue management (Wing, 2006).
 
 ### 6.2 Data Engineering
-In real-life data engineering ecosystems, HOTS drive financial fraud detection and e-commerce recommendation pipelines. Data engineers analyze high-velocity transaction logs to identify irregular behavioral patterns, evaluate streaming pipeline consistency to prevent data loss or duplication, and create real-time data lakehouse architectures that transform raw event streams into actionable business intelligence (Wing, 2006).
+In real-life data engineering, Grab's e-commerce and digital payment platform applies a real-time fraud detection data pipeline on evolving transaction graphs (Jiang *et al.*, 2022). By analyzing transaction logs between users and merchants, evaluating edge urgency in real time, and creating an incremental graph framework called Spade, the system detects coordinated fraud patterns such as customer-merchant collusion, deal-hunting, and click-farming, preventing up to 88.34% of potential fraudulent transactions (Jiang *et al.*, 2022).
 
 ## 7. For report
 
@@ -43,9 +43,11 @@ In real-life data engineering ecosystems, HOTS drive financial fraud detection a
 Higher Order Thinking Skills (HOTS) are advanced thinking skills that go beyond simple memorization and recalling facts to help people understand and solve difficult problems. According to the revised Bloom's Taxonomy by Anderson and Krathwohl (2001), HOTS consist of the top three levels of thinking, which are analyzing, evaluating, and creating. Analyzing means breaking information into smaller parts to see how they connect to one another, while evaluating means making judgments based on clear standards through checking and critiquing. At the highest level, creating involves putting different parts together in a new way to produce an original solution or product (Anderson and Krathwohl, 2001).
 
 ### 7.2 Applying HOTS in Computer Science and Data Engineering in Real Life
-In computer science and data engineering, Higher Order Thinking Skills (HOTS) are applied through computational thinking, which is the process of solving problems and designing systems using core computing concepts (Wing, 2006). Professionals use analyzing skills to break large, complex tasks into smaller parts and search through massive amounts of data to find useful patterns. They then use evaluating skills to check programs for correctness and efficiency, balance processing speed with storage capacity, and protect systems from errors. Finally, creating skills are used to build reliable data pipelines and real world systems, such as banking fraud detection and online shopping recommendation systems (Wing, 2006).
+In computer science and data engineering, Higher Order Thinking Skills (HOTS) are applied through computational thinking, which is the process of solving problems and designing systems using core computing concepts (Wing, 2006). Professionals use analyzing skills to break large, complex tasks into smaller parts and inspect massive amounts of data to find patterns (Wing, 2006). They then use evaluating skills to check programs for correctness and efficiency, balance processing speed with storage capacity, and protect systems from errors (Wing, 2006). Finally, creating skills are applied to build real world data pipelines, such as real time fraud detection systems for digital payments and online marketplaces (Jiang *et al.*, 2022).
 
 ## 8. References
 Anderson, L. W. and Krathwohl, D. R. (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. New York: Longman.
+
+Jiang, J., Li, Y., He, B., Hooi, B., Chen, J. and Kang, J. K. Z. (2022). Spade: A Real-Time Fraud Detection Framework on Evolving Graphs. *Proceedings of the VLDB Endowment*. 16(3), 461–469.
 
 Wing, J. M. (2006). Computational Thinking. *Communications of the ACM*. 49(3), 33–35.
