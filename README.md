@@ -109,8 +109,9 @@ industry-talk-creative-thinking/
 | 24 | 17/11/2026 | Amir | Writing | Personal Reflection | Report and individual-reflections.md |
 | 25 | 17/11/2026 | Siti | Literature Review & Drafting | Read and summarized key points on critical thinking (definition, characteristics, importance, and applications) | critical-thinking.md |
 | 26 | 17/11/2026 | Siti | Writing | Critical thinking | Report |
-| 27 | 17/11/2026 | | | | |
-| 28 | 17/11/2026 | | | | |
+| 27 | 17/11/2026 | Siti | Writing | Reflections | Report |
+| 28 | 17/11/2026 | Siti | Writing | Definition| Report |
+| 29 | | | | | |
 
 ---
 
