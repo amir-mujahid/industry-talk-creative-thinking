@@ -30,4 +30,4 @@ In Computer Science, scientific thinking helps developers test programs, identif
 Scientific thinking can be used in many real-life situations. For example, weather forecasting uses historical weather data and observations to predict future weather conditions. In healthcare, doctors analyse test results and medical evidence to understand a patient's condition and decide on suitable treatments.
 
 ## 7. References
-National Research Council (2012). A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. Available at: https://www.nationalacademies.org/read/13165/chapter/7 (Accessed: 12 November 2026).
+National Research Council (2012). A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://www.nationalacademies.org/read/13165/chapter/7. Available online 2012
