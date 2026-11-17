@@ -15,7 +15,7 @@ Students who obtained critical thinking demonstrate distinct cognitive, behavior
 
 ## 4. Importance of Critical Thinking
 
-
+​In computer science and data engineering, the rapid digitalization of modern institutions demands that user to use technological tools not merely to access information, but to foster reflective thinking processes rather than relying on surface-level (Jaramillo Gómez et al., 2025). When managing vast volumes of data, engineers apply critical thinking by discerning and rigorously assessing information overabundance, testing the reliability of data sources, distinguishing between proven facts and asserted claims, and extracting irrelevant details from evidence (Cömert, 2025; Jaramillo Gómez et al., 2025). Furthermore, data engineering workflows rely on systematic problem-solving, purposeful judgments based on evidence and criteria, and collaborative project-based methodologies to evaluate arguments and confront technical challenges (Cömert, 2025; Jaramillo Gómez et al., 2025). 
 
 ## 5. Application in Computer Science and Data Engineering
 
