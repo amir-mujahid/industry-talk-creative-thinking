@@ -108,7 +108,7 @@ industry-talk-creative-thinking/
 | 23 | 16/11/2026 | Amir | Writing | Prepared and wrote the content for Higher-Order Thinking Skills (HOTS) and Applying HOTS in Computer Science and Data Engineering | Report and hots-computer-science-data-engineering.md |
 | 24 | 17/11/2026 | Amir | Writing | Personal Reflection | Report and individual-reflections.md |
 | 25 | 17/11/2026 | Siti | Literature Review & Drafting | Read and summarized key points on critical thinking (definition, characteristics, importance, and applications) | critical-thinking.md |
-| 26 | 17/11/2026 | | | | |
+| 26 | 17/11/2026 | Siti | Writing | Critical thinking | Report |
 | 27 | 17/11/2026 | | | | |
 | 28 | 17/11/2026 | | | | |
 
