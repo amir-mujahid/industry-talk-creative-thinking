@@ -28,4 +28,4 @@ In Computer Science, mathematical thinking is used in programming, algorithm des
 Mathematical thinking is used in many real-life situations. For example, online shopping platforms analyse customer purchase patterns to recommend products. Banks also use mathematical methods to identify unusual transactions and detect possible fraud.
 
 ## 7. References
-OECD (2023). PISA 2022 Assessment and Analytical Framework. Paris: OECD Publishing. Available at: https://www.oecd.org/en/publications/pisa-2022-assessment-and-analytical-framework_dfe0bf9c-en.html (Accessed: 11 November 2026).
+OECD (2023). PISA 2022 Assessment and Analytical Framework. Paris: OECD Publishing. https://www.oecd.org/en/publications/pisa-2022-assessment-and-analytical-framework_dfe0bf9c-en.html. Available online 31 August 2023 
