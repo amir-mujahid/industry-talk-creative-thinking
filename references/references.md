@@ -11,6 +11,7 @@
 OECD (2023). PISA 2022 Assessment and Analytical Framework. Paris: OECD Publishing. https://www.oecd.org/en/publications/pisa-2022-assessment-and-analytical-framework_dfe0bf9c-en.html. Available online 31 August 2023
 
 ## 5. Scientific Thinking
+National Research Council (2012). A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas. Washington, DC: The National Academies Press. https://www.nationalacademies.org/read/13165/chapter/7. Available online 2012
 
 ## 6. Higher-Order Thinking Skills (HOTS)
 Anderson, L. W. and Krathwohl, D. R. (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. New York: Longman.
