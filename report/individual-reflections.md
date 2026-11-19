@@ -1,0 +1,118 @@
+
+# Individual Reflections
+
+## Member 1 - amir
+
+### 1. Personal Reflection on the Industry Talk
+Attending Dr. Zahari Othman's talk on Creative Thinking gave me a quiet moment to pause and look at how I work. Through my work at Weir and building Cogniv, I have always liked planning properly before starting anything, from system structure to documentation. Even so, listening to Dr. Zahari reminded me that good planning is not just about organizing tasks or writing neat code. It also takes patience to question my own ideas, look at a problem from another angle, and think carefully before deciding. As a first-year student at UTM, this talk made me feel more motivated to keep growing not only in technical skills, but also in how I think and lead a team.
+
+### 2. Knowledge and Skills Gained
+The session sharpened my understanding of how different thinking skills support one another:
+
+- **Creative Thinking:** Looking beyond the first workable solution to come up with better ideas.
+- **Critical Thinking:** Checking assumptions and weighing pros and cons before making a decision.
+- **Mathematical and Scientific Thinking:** Using logic, patterns, testing, and real evidence to prove whether an idea actually works.
+- **Higher-Order Thinking Skills (HOTS):** Moving from just understanding a topic to analyzing problems deeply, evaluating options, and creating useful solutions.
+
+### 3. Application to Computer Science and Data Engineering
+In Computer Science and Data Engineering, one small mistake in early thinking can affect the whole system later. At Weir, working on internal software workflows and data processing taught me how important it is to test ideas carefully before building. In Cogniv, organizing student notes, schedules, and data also depends on understanding what users actually need. These thinking skills help me connect what I learn in class with real software and data problems.
+
+### 4. Three-Year Personal Development Plan
+
+#### Year 1
+Build a strong base in my Year 1 courses, including Computer System and Organization (`SCSC1013`), Fundamental Programming Concepts (`SCSE1013`), Discrete Structure (`SCSS1013`), Introduction to Cloud Computing (`SCST1053`), and Data Engineering Ecosystem (`SCST1133`). I also want to become a more supportive group leader and keep improving my teamwork and problem-solving skills.
+
+#### Year 2
+Strengthen my skills in databases, cloud systems, and data processing while continuing to improve Cogniv and take on harder technical projects with my coursemates.
+
+#### Year 3
+Gain deeper industry experience through an internship in data engineering and complete a meaningful final-year project that solves a real-world data problem.
+
+### 5. Expected Career Goals
+After graduating, I hope to work as a Data Engineer or Software Engineer building reliable data systems and useful products like Cogniv that genuinely help people in their daily work and studies.
+
+### 6. Report
+Working at Weir and building Cogniv taught me to plan carefully before I start coding. Listening to Dr. Zahari Othman reminded me that good engineering also needs creative, critical, and higher order thinking so I can question my own ideas and lead others better. Over the next three years at UTM, I want to build a strong foundation in programming, discrete structure, cloud computing, and data engineering in Year 1, grow through harder data projects in Year 2, and complete an industry internship in Year 3 to become a reliable Data Engineer.
+
+---
+
+## Member 2 - jiaxuan
+
+### 1. Personal Reflection on the Industry Talk
+The industry talk helped me understand that thinking skills are important not only in studying but also in our future careers. I learned that creative thinking allows us to come up with different ideas, while critical thinking helps us analyse and choose the best solution. The speaker also introduced mathematical thinking, scientific thinking and metacognition.
+
+One topic that I found interesting was metacognition, which means thinking about our own thinking. It teaches us to plan, monitor and evaluate our progress. I realised that solving a problem is not only about getting the correct answer, but also understanding the steps we take to reach it.
+
+Overall, this talk reminded me that I should not depend only on memorising information. I need to learn how to think, ask questions and improve myself.
+
+### 2. Knowledge and Skills Gained
+From this talk, I gained a better understanding of several important thinking skills.
+
+Creative Thinking: Developing new ideas and finding alternative solutions.
+
+Critical Thinking: Analysing information and evaluating different choices before making decisions.
+
+Mathematical Thinking: Using logical reasoning, patterns and calculations to solve problems.
+
+Scientific Thinking: Using observation, experiments and evidence to understand problems.
+
+Metacognition: Planning, monitoring and evaluating my own learning process.
+
+I also learned about Polya's Problem-Solving Model, which includes understanding the problem, solving the problem and looking back at the solution. These skills can help me become a better learner and problem solver.
+
+### 3. Application to Computer Science and Data Engineering
+As a Data Engineering student, I believe these thinking skills are useful in my future studies and career. For example, creative thinking can help me find different ways to design data pipelines and improve data processing. Critical thinking allows me to identify errors and check whether the data is reliable. Metacognition also allows me to review my work, identify mistakes and improve my coding skills.
+
+### 4. Three-Year Personal Development Plan
+
+#### Year 1
+I will focus on building a strong foundation in programming, mathematics and computer science. I will practise coding regularly and improve my problem-solving skills through assignments and exercises.
+
+#### Year 2
+I plan to improve my technical skills in Python, SQL, databases and cloud computing. I will also participate in group projects to gain more experience in teamwork and applying my knowledge to real problems.
+
+#### Year 3
+I hope to gain practical experience through internships and real-world projects. I will also explore professional certifications related to data engineering to prepare myself for the working environment.
+
+### 5. Expected Career Goals
+My goal is to become a Data Engineer in the future. I hope to develop strong technical skills in programming, database management and data processing. In the future, I hope to work in the technology industry, gain more experience and continue learning about new technologies.
+
+---
+
+## Member 3 - amni
+
+### 1. Personal Reflection on the Industry Talk
+
+### 2. Knowledge and Skills Gained
+
+### 3. Application to Computer Science and Data Engineering
+
+### 4. Three-Year Personal Development Plan
+
+#### Year 1
+
+#### Year 2
+
+#### Year 3
+
+### 5. Expected Career Goals
+
+---
+
+## Member 4 - siti
+
+### 1. Personal Reflection on the Industry Talk
+
+### 2. Knowledge and Skills Gained
+
+### 3. Application to Computer Science and Data Engineering
+
+### 4. Three-Year Personal Development Plan
+
+#### Year 1
+
+#### Year 2
+
+#### Year 3
+
+### 5. Expected Career Goals
