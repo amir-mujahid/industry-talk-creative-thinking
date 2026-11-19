@@ -22,7 +22,7 @@ It documents our research, academic references, individual contributions, task d
 |---|---|---|---|
 | 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | Group Leader |
 | 2 | Seah Jia Xuan | A26CS0364 | Member |
-| 3 | Nur Amni Najiha binti Nor Hizam | | Member |
+| 3 | Nur Amni Najiha binti Nor Hizam | A26CS0289 | Member |
 | 4 | Siti Nuraishah binti Mohd Hatta | A26CS0377 | Member |
 
 ## 4. Research Topics
