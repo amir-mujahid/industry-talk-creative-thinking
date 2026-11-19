@@ -4,6 +4,9 @@
 ## 1. Speaker Experience
 
 ## 2. Critical Thinking
+Cömert, M. (2025). An Investigation of Critical Thinking and Professional Competence: Critical Thinking and Professional Competence. International Journal of Curriculum and Instruction. 17(1), 16–26.
+
+​Jaramillo Gómez, D. L., Álvarez Maestre, A. J., Parada Trujillo, A. E., Pérez Fuentes, C. A., Bedoya Ortiz, D. H., and Sanabria Alarcón, R. K. (2025). Determining Factors for the Development of Critical Thinking in Higher Education. Journal of Intelligence. 13(6), 59
 
 ## 3. Creative Thinking
 
