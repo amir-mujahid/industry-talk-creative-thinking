@@ -111,7 +111,14 @@ industry-talk-creative-thinking/
 | 26 | 17/11/2026 | Siti | Writing | Critical thinking | Report |
 | 27 | 17/11/2026 | Siti | Writing | Reflections | Report |
 | 28 | 17/11/2026 | Siti | Writing | Definition| Report |
-| 29 | 19/11/2026| Jia Xuan | Research | Speaker Experience | speaker-experience.md|
+| 29 | 18/11/2026 | Siti | Submitting case study task | Canva | e-Learning UTM |
+| 30 | 19/11/2026| Jia Xuan | Research | Speaker Experience | speaker-experience.md|
+| 31 | 19/11/2026 | Siti | Writing | Drafted and refined Personal Reflection on the Industry Talk | report/individual-reflections.md |
+| 32 | 19/11/2026 | Siti | Writing | Wrote Knowledge and Skills Gained section | report/individual-reflections.md |
+| 33 | 19/11/2026 | Siti | Writing | Drafted Application to Computer Science and Data Engineering section | report/individual-reflections.md |
+| 34 | 19/11/2026 | Siti | Writing | Outlined Three-Year Personal Development Plan (Year 1 to Year 3) | report/individual-reflections.md |
+| 35 | 19/11/2026 | Siti | Writing | Wrote Expected Career Goals section | report/individual-reflections.md |
+| 36 | 19/11/2026 | Siti | AI Assistance | Used AI to refine, paraphrase, and polish grammar across all sections of the individual reflection | report/individual-reflections.md |
 
 ---
 
