@@ -120,9 +120,13 @@ Through the session, I gained a clearer perspective on the core cognitive abilit
 My aim for the next three years, my primary strategy for success will be shifting from passive learning to active, systematic problem-solving. Furthermore, I will apply critical and analytical thinking to question system assumptions, evaluate data reliability, and understand the underlying logic behind algorithms and data pipelines by building real-world, project-based portfolios each semester. Additionally, I aim to actively participate in hackathons, peer discussions, and code reviews to sharpen my communication and teamwork, ensuring I graduate not just as a programmer, but as an adaptable, independent problem-solver ready for the evolving data ecosystem. 
 
 #### Year 1
+I want to build a solid base in programming, databases, and math. Instead of just memorizing syntax, I will focus on understanding the logic behind my code and reflecting on how I approach problems.
 
 #### Year 2
+I plan to get more hands-on experience by working with real datasets through personal projects, group assignments, and hackathons. This will help me practice cleaning messy data, checking if my sources are reliable, and building systems that scale well.
 
 #### Year 3
+My goal is to get ready for the industry through internships and contributing to research or open-source projects. I also want to improve how I communicate technical ideas so I can connect software solutions with real business needs by the time I graduate.
 
 ### 5. Expected Career Goals
+After I graduate, my goal is to become a Field Data Engineer at Amazon Web Services (AWS). As a first-year student, I am still at the beginning of my journey, but I am really drawn to the idea of working directly with different companies to help them organize and manage their data on the cloud. What excites me most about a field role is that it isn't just about coding behind a screen, it's about talking to people, understanding their business problems, and helping them turn messy data into something useful. To work toward this goal, I am committed to building a strong foundation in my classes now, slowly exploring cloud technologies, and taking on small projects over the next few years so I'm ready for the role by the time I finish my degree.
