@@ -32,4 +32,4 @@ The talk also introduced Polya's Problem-Solving Model, which includes understan
 The thinking skills discussed in the talk are important for Computer Science and Data Engineering. Critical Thinking helps us evaluate data and identify problems, while Creative Thinking encourages us to explore different solutions. Mathematical Thinking supports algorithm design and data analysis. Scientific Thinking helps us test programs, identify errors and ensure data quality. Metacognitive Thinking also helps us monitor our learning and improve our problem-solving strategies.
 
 ## 6. References
-Dr. Zahari Othman. Metacognitive Learning. Centre for Teaching Thinking and Innovation (CenT-TI).
+Othman, Z. (n.d.). Zahari Othman. Centre for Teaching Thinking & Innovation (CenT-TI). https://cent-ti.com.my/zahari-othman/.
