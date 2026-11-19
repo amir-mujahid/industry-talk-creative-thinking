@@ -117,7 +117,8 @@ industry-talk-creative-thinking/
 
 ## 8. GitHub Project Board
 
-- **Repository:** [industry-talk-creative-thinking](https://github.com/amir-mujahid/industry-talk-creative-thinking)
+- **Repository:** [s3-g07](https://github.com/SCST1133-2026-fall/s3-g07)
+- **Project Board:** [S3-G07 Project Board](https://github.com/orgs/SCST1133-2026-fall/projects/44)
 
 ## 9. Final Deliverable
 
