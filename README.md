@@ -3,17 +3,18 @@
 
 ## 1. Project Overview
 
-This repository serves as the central workspace for our group in completing Assignment 1: Industry Talk & Academic Writing.
+This repository serves as the central workspace for **Group S03-G7 (Tech Titans)** in **SCST1133 (Data Engineering Ecosystem)**, starting with Assignment 1: Industry Talk & Academic Writing.
 
-It documents our research, academic references, individual contributions, task distribution, and collaboration activities throughout the assignment.
+It documents our research, academic references, individual contributions, task distribution, and collaboration activities throughout our group coursework.
 
 ## 2. Assignment Information
 
 - **Course:** DATA ENGINEERING ECOSYSTEM (SCST1133)
 - **Assignment:** ASSIGNMENT 1: INDUSTRY TALK & ACADEMIC WRITING
+- **Industry Talk:** Creative Thinking by Dr. Zahari Othman (Director, CenT-TI · 3 November 2026)
 - **Lecturer:** Dr. Mohd Shahizan bin Othman
-- **Submission Date:**
-- **Group:** S03-G7
+- **Submission Date:** 20 November 2026 (`S03-G7.pdf` on UTM e-Learning) & 27 November 2026 (GitHub + LinkedIn links), before 5.00 pm MYT
+- **Group:** S03-G7 · Tech Titans
 
 ## 3. Group Members
 
@@ -39,9 +40,11 @@ The academic writing covers the following topics:
 ## 5. Repository Structure
 
 ```text
-industry-talk-creative-thinking/
+s3-g07/
 │
+├── PROJECT BOARD GUIDE.md
 ├── README.md
+├── S03-G7_GOOGLE_FLU_TRENDS.pdf
 │
 ├── documentation/
 │   ├── member-contributions.md
@@ -53,6 +56,8 @@ industry-talk-creative-thinking/
 ├── report/
 │   ├── individual-reflections.md
 │   └── images/
+│       ├── hots-bloom-taxonomy.png
+│       └── hots-cs-de-pipeline.png
 │
 └── research/
     ├── speaker-experience.md
@@ -65,13 +70,13 @@ industry-talk-creative-thinking/
 
 ## 6. Collaboration Workflow
 
-1. Distribute research topics and responsibilities among group members.
+1. Distribute research topics and deliverables in `documentation/task-distribution.md` and GitHub Issues.
 2. Search for relevant academic papers and supporting materials.
-3. Document research findings in the respective Markdown files.
+3. Document research findings in the respective Markdown files (`research/*.md`) and assemble the 3-page Word report.
 4. Record all research activities, AI prompts, and assigned tasks in the Log Activity section below.
-5. Update individual contributions and task progress.
-6. Use GitHub commits and other collaboration features to track group activities.
-7. Review and compile the research into the final academic report.
+5. Update `documentation/member-contributions.md` and sync completed sections and citations (`references/references.md`, `report/individual-reflections.md`) into Git.
+6. Track tasks and milestones across **Todo**, **In Progress**, and **Done** on [S3-G07 Project Board](https://github.com/orgs/SCST1133-2026-fall/projects/44).
+7. Review formatting, export `S03-G7.pdf`, and submit via UTM e-Learning and the course Submission page.
 
 ---
 
@@ -112,6 +117,8 @@ industry-talk-creative-thinking/
 | 27 | 17/11/2026 | Siti | Writing | Reflections | Report |
 | 28 | 17/11/2026 | Siti | Writing | Definition| Report |
 | 29 | 19/11/2026| Jia Xuan | Research | Speaker Experience | speaker-experience.md|
+| 30 | 19/11/2026 | Amir | Org Migration & Board Setup | Migrated repository history to `SCST1133-2026-fall/s3-g07` and created `S3-G07 Project Board`, milestones, and member issues | s3-g07, Project Board |
+| 31 | 19/11/2026 | Amir | Documentation Update | Updated `task-distribution.md`, `member-contributions.md`, and `README.md` to align with git history, Word report status, and course deadlines | documentation/, README.md |
 
 ---
 
@@ -119,9 +126,13 @@ industry-talk-creative-thinking/
 
 - **Repository:** [s3-g07](https://github.com/SCST1133-2026-fall/s3-g07)
 - **Project Board:** [S3-G07 Project Board](https://github.com/orgs/SCST1133-2026-fall/projects/44)
+- **Milestones:** `Topic 3: Case Study` (19 Nov 2026) · `Assignment 1: Creative Thinking` (20/27 Nov 2026) · `Video: Data Engineering Lifecycle` (23/30 Nov 2026)
 
 ## 9. Final Deliverable
 
-- **Deliverable:** Academic Writing – Industry Talk: Creative Thinking
-- **Format:** PDF / DOCX
-- **Maximum Length:** 3 Pages
+- **Deliverable:** Academic Writing – Industry Talk 1: Creative Thinking (`S03-G7.pdf`)
+- **Format:** PDF (exported from Word, named `S03-G7.pdf`)
+- **Maximum Length:** 3 Pages (Page 1 Cover + Pages 2–3 Content)
+- **Submission Schedule (5.00 pm MYT):**
+  - **20 Nov 2026:** Upload `S03-G7.pdf` to UTM e-Learning
+  - **27 Nov 2026:** Upload `S03-G7.pdf` to GitHub, publish LinkedIn post, and submit both links on the course Submission page
