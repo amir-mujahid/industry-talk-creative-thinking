@@ -111,7 +111,7 @@ industry-talk-creative-thinking/
 | 26 | 17/11/2026 | Siti | Writing | Critical thinking | Report |
 | 27 | 17/11/2026 | Siti | Writing | Reflections | Report |
 | 28 | 17/11/2026 | Siti | Writing | Definition| Report |
-| 29 | | | | | |
+| 29 | 19/11/2026| Jia Xuan | Research | Speaker Experience | speaker-experience.md|
 
 ---
 
