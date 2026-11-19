@@ -102,12 +102,22 @@ My goal is to become a Data Engineer in the future. I hope to develop strong tec
 ## Member 4 - siti
 
 ### 1. Personal Reflection on the Industry Talk
+One of the key takeaways from this industry talk is the lack of awareness surrounding the importance of critical thinking skills and metacognition among students and the general public. Many people do not realize how to use their minds to their full potential, allowing their cognitive abilities to remain untapped. Everyone should take complete control of how they think and reason efficiently, as these not only aids in daily decision-making, but also helps empower technologies and those around them, drive innovation, and elevate how industries operate. While cognitive abilities and metacognition is definitely a skill that can be learned and applied, the depth of thinking varies because not everyone naturally possesses the same level of intelligence quotient without proper training. Therefore, it is crucial for educational institutions to foster these skills from an early age, cultivating capable individuals who will eventually become the future leaders of our country and industry. 
 
 ### 2. Knowledge and Skills Gained
+Through the session, I gained a clearer perspective on the core cognitive abilities required to solve complex problems effectively and efficiently:
+
+- **Creative Thinking** : Moving past conventional or immediate answers to explore innovative and efficient aproach
+- **Critical Thinking** : Objectively questioning underlying assumptions and carefully evaluating the trade-offs of every option before committing to a solution
+- **Mathematical and Scientific Reasoning** : Relying on logic, patterns and actual testing to make sure an idea holds up in real-life hands on
+- **Higher-Order Thinking Skills (HOTS)** : Going beyond just memorizing or understand a topic to actually breaking down tough problems, comparing options and building something useful
 
 ### 3. Application to Computer Science and Data Engineering
+​As a Computer Science and Data Engineering student, I can already see how useful these thinking skills will be in my classes and future work. Using creative thinking pushes me to look past the usual methods when building data pipelines or figuring out better ways to handle information. Meanwhile, critical thinking helps me catch logic mistakes early and double-check that the data I'm using is actually accurate. Taking a step back to review my own code also makes it much easier to learn from my bugs and write cleaner programs moving forward.
 
 ### 4. Three-Year Personal Development Plan
+
+My aim for the next three years, my primary strategy for success will be shifting from passive learning to active, systematic problem-solving. Furthermore, I will apply critical and analytical thinking to question system assumptions, evaluate data reliability, and understand the underlying logic behind algorithms and data pipelines by building real-world, project-based portfolios each semester. Additionally, I aim to actively participate in hackathons, peer discussions, and code reviews to sharpen my communication and teamwork, ensuring I graduate not just as a programmer, but as an adaptable, independent problem-solver ready for the evolving data ecosystem. 
 
 #### Year 1
 
