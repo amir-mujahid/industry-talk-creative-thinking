@@ -126,6 +126,12 @@ s3-g07/
 | 36 | 19/11/2026 | Siti | AI Assistance | Used AI to refine, paraphrase, and polish grammar across all sections of the individual reflection | report/individual-reflections.md |
 | 37 | 19/11/2026 | Amir | Org Migration & Board Setup | Migrated repository history to `SCST1133-2026-fall/s3-g07` and created `S3-G07 Project Board`, milestones, and member issues | s3-g07, Project Board |
 | 38 | 19/11/2026 | Amir | Documentation Update | Updated `task-distribution.md`, `member-contributions.md`, and `README.md` to align with git history, Word report status, and course deadlines | documentation/, README.md |
+| 39 | 19/11/2026 | Amni | Research | Researched the definition and characteristics of creative thinking | research/creative-thinking.md |
+| 40 | 19/11/2026 | Amni | Research | Researched the importance and applications of creative thinking in Computer Science and Data Engineering | research/creative-thinking.md |
+| 41 | 19/11/2026 | Amni | Research & Writing | Prepared real-life applications and references for creative thinking. | research/creative-thinking.md |
+| 42 | 19/11/2026 | Amni | Report Writing | Wrote personal reflection on the industry talk and knowledge and skills gained. | report/individual-reflections.md |
+| 43 | 19/11/2026 | Amni | Report Writing | Explained the application of creative thinking in Computer Science and Data Engineering. | report/individual-reflections.md |
+| 44 | 19/11/2026 | Amni | Report Writing | Prepared a three-year personal development plan and expected career goals. | report/individual-reflections.md |
 
 ---
 
