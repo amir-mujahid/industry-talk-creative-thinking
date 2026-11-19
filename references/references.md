@@ -10,6 +10,13 @@ Cömert, M. (2025). An Investigation of Critical Thinking and Professional Compe
 
 ## 3. Creative Thinking
 
+Runco, M.A. and Jaeger, G.J. (2012). 'The Standard Definition of Creativity'. Creativity Research Journal, 24(1), pp. 92–96.
+https://doi.org/10.1080/10400419.2012.650092
+
+Romero, M., Lepage, A. and Lille, B. (2017). 'Computational Thinking Development Through Creative Programming in Higher Education'. International Journal of Educational Technology in Higher Education, 14, Article 42.
+https://doi.org/10.1186/s41239-017-0080-z
+
+
 ## 4. Mathematical Thinking
 OECD (2023). PISA 2022 Assessment and Analytical Framework. Paris: OECD Publishing. https://www.oecd.org/en/publications/pisa-2022-assessment-and-analytical-framework_dfe0bf9c-en.html. Available online 31 August 2023
 
