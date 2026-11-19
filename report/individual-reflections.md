@@ -83,19 +83,38 @@ My goal is to become a Data Engineer in the future. I hope to develop strong tec
 
 ### 1. Personal Reflection on the Industry Talk
 
+The industry talk by Dr. Zahari Othman on Creative Thinking taught me the importance of thinking creatively and exploring different ways to solve complex problems. I learned that creative thinking is not only about generating new ideas but also about finding useful and effective solutions. The talk encouraged me to become more confident, open-minded and willing to try different approaches when facing challenges rather than traditional methods.
+
 ### 2. Knowledge and Skills Gained
+
+Through this industry talk, I gained a better understanding of creative thinking, critical thinking, mathematical thinking and scientific thinking. I also learned about Higher-Order Thinking Skills (HOTS), which include analysing, evaluating and creating. These skills help me improve my problem-solving abilities, make better decisions and develop innovative ideas. I also realized that continuous learning and creativity are important for personal and professional development.
 
 ### 3. Application to Computer Science and Data Engineering
 
+Creative thinking can be applied in Computer Science and Data Engineering by developing innovative applications, solving programming problems and finding better ways to manage and process data. For example, creative thinking can help developers design useful software applications, while data engineers can develop efficient data pipelines and improve data processing systems. I hope to apply these skills in my future assignments and projects.
+
 ### 4. Three-Year Personal Development Plan
 
-#### Year 1
+**Year 1**
+- Strengthen my foundation in programming and computer science.
+- Improve my problem-solving and critical thinking skills.
+- Learn basic programming languages and database concepts.
 
-#### Year 2
 
-#### Year 3
+**Year 2**
+- Develop more practical skills in Data Engineering and data analysis.
+- Participate in group projects and collaborative activities.
+- Improve my programming and technical knowledge.
+- Explore new technologies and develop innovative solutions.
+
+**Year 3**
+- Gain practical experience through internships.
+- Improve my communication, teamwork and professional skills.
+- Prepare myself for future career opportunities in the technology industry.
 
 ### 5. Expected Career Goals
+
+My goal is to become a skilled and confident professional in the technology industry, especially in Computer Science and Data Engineering. I hope to gain sufficient technical knowledge and practical experience to develop useful solutions to real-world problems. I also want to continue improving my creative thinking, critical thinking and problem-solving abilities so that I can adapt to new technologies and become successful in my future career.
 
 ---
 
