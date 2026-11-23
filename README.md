@@ -1,13 +1,19 @@
 
-# Industry Talk: Creative Thinking
+# SCST1133 – Data Engineering Ecosystem (Group S03-G7 · Tech Titans)
 
 ## 1. Project Overview
 
-This repository serves as the central workspace for **Group S03-G7 (Tech Titans)** in **SCST1133 (Data Engineering Ecosystem)**, starting with Assignment 1: Industry Talk & Academic Writing.
+This repository serves as the central workspace for **Group S03-G7 (Tech Titans)** in **SCST1133 (Data Engineering Ecosystem)** at the Faculty of Computing, Universiti Teknologi Malaysia (Semester 1, 2026/2027).
 
-It documents our research, academic references, individual contributions, task distribution, and collaboration activities throughout our group coursework.
+Each course assessment is organized cleanly below so academic writing files, case-study deliverables, and video production templates stay easy to navigate without breaking submitted links:
 
-## 2. Assignment Information
+| Coursework Task | Location | Key Deliverables | Deadlines (5.00 pm MYT) |
+|---|---|---|---|
+| **Topic 3 · Case Study** | Root | [`S03-G7_GOOGLE_FLU_TRENDS.pdf`](S03-G7_GOOGLE_FLU_TRENDS.pdf) | 19 Nov 2026 (Course Website) |
+| **Assignment 1 · Industry Talk 1 (Creative Thinking)** | Root (`research/`, `report/`, `references/`, `documentation/`) | Academic report (`S03-G7.pdf`), research notes, reflections & Log Activity (below) | 20 Nov 2026 (UTM e-Learning) · 27 Nov 2026 (GitHub + LinkedIn) |
+| **Group Video · Data Engineering Lifecycle (Formula 1)** | [`video-lifecycle/`](video-lifecycle/README.md) | [Overview](video-lifecycle/README.md), [Storyboard](video-lifecycle/storyboard.md), [YouTube Description](video-lifecycle/youtube-description.md) & YouTube video | 23 Nov 2026 (Case study reg.) · 30 Nov 2026 (Course Website + UTM e-Learning) |
+
+## 2. Assignment 1 Information (Academic Writing)
 
 - **Course:** DATA ENGINEERING ECOSYSTEM (SCST1133)
 - **Assignment:** ASSIGNMENT 1: INDUSTRY TALK & ACADEMIC WRITING
@@ -42,30 +48,36 @@ The academic writing covers the following topics:
 ```text
 s3-g07/
 │
+├── .gitignore
 ├── PROJECT BOARD GUIDE.md
 ├── README.md
-├── S03-G7_GOOGLE_FLU_TRENDS.pdf
+├── S03-G7_GOOGLE_FLU_TRENDS.pdf             # Topic 3 · Case Study (submitted)
 │
-├── documentation/
+├── documentation/                           # Assignment 1 · Academic Writing
 │   ├── member-contributions.md
 │   └── task-distribution.md
 │
-├── references/
+├── references/                              # Assignment 1 · Academic Writing
 │   └── references.md
 │
-├── report/
+├── report/                                  # Assignment 1 · Academic Writing
 │   ├── individual-reflections.md
 │   └── images/
 │       ├── hots-bloom-taxonomy.png
 │       └── hots-cs-de-pipeline.png
 │
-└── research/
-    ├── speaker-experience.md
-    ├── critical-thinking.md
-    ├── creative-thinking.md
-    ├── mathematical-thinking.md
-    ├── scientific-thinking.md
-    └── hots-computer-science-data-engineering.md
+├── research/                                # Assignment 1 · Academic Writing
+│   ├── speaker-experience.md
+│   ├── critical-thinking.md
+│   ├── creative-thinking.md
+│   ├── mathematical-thinking.md
+│   ├── scientific-thinking.md
+│   └── hots-computer-science-data-engineering.md
+│
+└── video-lifecycle/                         # Group Video · Formula 1 (8%)
+    ├── README.md
+    ├── storyboard.md
+    └── youtube-description.md
 ```
 
 ## 6. Collaboration Workflow
@@ -141,11 +153,17 @@ s3-g07/
 - **Project Board:** [S3-G07 Project Board](https://github.com/orgs/SCST1133-2026-fall/projects/44)
 - **Milestones:** `Topic 3: Case Study` (19 Nov 2026) · `Assignment 1: Creative Thinking` (20/27 Nov 2026) · `Video: Data Engineering Lifecycle` (23/30 Nov 2026)
 
-## 9. Final Deliverable
+## 9. Deliverables
 
-- **Deliverable:** Academic Writing – Industry Talk 1: Creative Thinking (`S03-G7.pdf`)
-- **Format:** PDF (exported from Word, named `S03-G7.pdf`)
-- **Maximum Length:** 3 Pages (Page 1 Cover + Pages 2–3 Content)
+### Assignment 1 – Industry Talk 1: Creative Thinking (Academic Writing)
+- **Deliverable:** Academic report (`S03-G7.pdf`, max 3 pages: Page 1 Cover + Pages 2–3 Content)
 - **Submission Schedule (5.00 pm MYT):**
   - **20 Nov 2026:** Upload `S03-G7.pdf` to UTM e-Learning
   - **27 Nov 2026:** Upload `S03-G7.pdf` to GitHub, publish LinkedIn post, and submit both links on the course Submission page
+
+### Video – The Data Engineering Lifecycle (Formula 1 · 8%)
+- **Workspace:** [`video-lifecycle/`](video-lifecycle/README.md) ([Storyboard](video-lifecycle/storyboard.md) · [YouTube Description](video-lifecycle/youtube-description.md))
+- **Deliverable:** 5-minute group video (`SCST1133 | The Data Engineering Lifecycle | S03-G7`, Public or Unlisted on YouTube, real member voices & visible faces)
+- **Submission Schedule (5.00 pm MYT):**
+  - **23 Nov 2026:** Register case study (`Formula 1`) on the course Submission page
+  - **30 Nov 2026:** Submit YouTube link on both the course Submission page and UTM e-Learning (by Group Leader); keep MP4 backup in Google Drive

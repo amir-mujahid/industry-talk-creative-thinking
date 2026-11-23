@@ -1,5 +1,7 @@
 # Member Contributions
 
+> **Scope:** Assignment 1 – Industry Talk 1 (Creative Thinking). For the Group Video assignment (Formula 1), see [`video-lifecycle/README.md`](../video-lifecycle/README.md).
+
 ## Individual Contributions
 
 ### Member 1 - Amir (Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo, A26CS0203)

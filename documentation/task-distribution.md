@@ -1,5 +1,7 @@
 # Task Distribution
 
+> **Scope:** Assignment 1 – Industry Talk 1 (Creative Thinking). For the Group Video assignment (Formula 1), see [`video-lifecycle/README.md`](../video-lifecycle/README.md).
+
 ## Group Information
 
 - Group Name: S03-G7 · Tech Titans (`SCST1133-2026-fall/s3-g07`)
