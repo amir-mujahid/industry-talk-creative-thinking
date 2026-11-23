@@ -30,7 +30,7 @@
 
 ## Group Contributions
 
-- Collaborated to complete the 3-page Assignment 1 academic report in Microsoft Word across all required sections (Page 1 Cover, Speaker Experience, Critical/Creative/Mathematical/Scientific Thinking, HOTS & CS/DE Applications, all 4 individual 3-year reflections, and Harvard references), ready for submission (`S03-G7.pdf`).
+- Collaborated to complete and submit the 3-page Assignment 1 academic report across all required sections (Page 1 Cover, Speaker Experience, Critical/Creative/Mathematical/Scientific Thinking, HOTS & CS/DE Applications, all 4 individual 3-year reflections, and Harvard references), archived at [`report/S03-G7.pdf`](../report/S03-G7.pdf).
 - Maintained a shared GitHub workspace (`SCST1133-2026-fall/s3-g07`), centralized `README.md` Log Activity, and `S3-G07 Project Board` for tracking research, writing, and Topic 3 deliverables.
 
 ## Challenges Encountered
@@ -43,4 +43,4 @@
 
 - Consolidated separate tracking files into the single **Log Activity** table in `README.md` (`3a6d17a`) for unified visibility.
 - Migrated full Git history into `SCST1133-2026-fall/s3-g07` (`f04f7e5`) while preserving `PROJECT BOARD GUIDE.md`, and linked `S3-G07 Project Board`.
-- Next step: export and submit `S03-G7.pdf` by **20 Nov 2026 (5.00 pm)**, sync the completed Word sections into Git (`research/speaker-experience.md`, `research/creative-thinking.md`, `report/individual-reflections.md`, `references/references.md`, `README.md`), and upload `S03-G7.pdf` to GitHub + LinkedIn by **27 Nov 2026 (5.00 pm)**.
+- Finalized and submitted [`report/S03-G7.pdf`](../report/S03-G7.pdf) to UTM e-Learning (**20 Nov 2026**), synced all completed sections and references into Git, and archived the final PDF in `report/S03-G7.pdf` ahead of the **27 Nov 2026 (5.00 pm)** GitHub + LinkedIn submission.

@@ -10,7 +10,7 @@ Each course assessment is organized cleanly below so academic writing files, cas
 | Coursework Task | Location | Key Deliverables | Deadlines (5.00 pm MYT) |
 |---|---|---|---|
 | **Topic 3 · Case Study** | Root | [`S03-G7_GOOGLE_FLU_TRENDS.pdf`](S03-G7_GOOGLE_FLU_TRENDS.pdf) | 19 Nov 2026 (Course Website) |
-| **Assignment 1 · Industry Talk 1 (Creative Thinking)** | Root (`research/`, `report/`, `references/`, `documentation/`) | Academic report (`S03-G7.pdf`), research notes, reflections & Log Activity (below) | 20 Nov 2026 (UTM e-Learning) · 27 Nov 2026 (GitHub + LinkedIn) |
+| **Assignment 1 · Industry Talk 1 (Creative Thinking)** | Root (`research/`, `report/`, `references/`, `documentation/`) | Academic report ([`report/S03-G7.pdf`](report/S03-G7.pdf)), research notes, reflections & Log Activity (below) | 20 Nov 2026 (UTM e-Learning · submitted) · 27 Nov 2026 (GitHub + LinkedIn) |
 | **Group Video · Data Engineering Lifecycle (Formula 1)** | [`video-lifecycle/`](video-lifecycle/README.md) | [Overview](video-lifecycle/README.md), [Storyboard](video-lifecycle/storyboard.md), [YouTube Description](video-lifecycle/youtube-description.md) & YouTube video | 23 Nov 2026 (Case study reg.) · 30 Nov 2026 (Course Website + UTM e-Learning) |
 
 ## 2. Assignment 1 Information (Academic Writing)
@@ -61,6 +61,7 @@ s3-g07/
 │   └── references.md
 │
 ├── report/                                  # Assignment 1 · Academic Writing
+│   ├── S03-G7.pdf                           # Final submitted report (max 3 pages)
 │   ├── individual-reflections.md
 │   └── images/
 │       ├── hots-bloom-taxonomy.png
@@ -156,10 +157,10 @@ s3-g07/
 ## 9. Deliverables
 
 ### Assignment 1 – Industry Talk 1: Creative Thinking (Academic Writing)
-- **Deliverable:** Academic report (`S03-G7.pdf`, max 3 pages: Page 1 Cover + Pages 2–3 Content)
+- **Deliverable:** Academic report ([`report/S03-G7.pdf`](report/S03-G7.pdf), max 3 pages: Page 1 Cover + Pages 2–3 Content)
 - **Submission Schedule (5.00 pm MYT):**
-  - **20 Nov 2026:** Upload `S03-G7.pdf` to UTM e-Learning
-  - **27 Nov 2026:** Upload `S03-G7.pdf` to GitHub, publish LinkedIn post, and submit both links on the course Submission page
+  - **20 Nov 2026:** Upload `S03-G7.pdf` to UTM e-Learning *(submitted)*
+  - **27 Nov 2026:** Upload [`report/S03-G7.pdf`](report/S03-G7.pdf) to GitHub, publish LinkedIn post, and submit both links on the course Submission page
 
 ### Video – The Data Engineering Lifecycle (Formula 1 · 8%)
 - **Workspace:** [`video-lifecycle/`](video-lifecycle/README.md) ([Storyboard](video-lifecycle/storyboard.md) · [YouTube Description](video-lifecycle/youtube-description.md))

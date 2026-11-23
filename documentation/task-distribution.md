@@ -13,11 +13,11 @@
 
 | No. | Member | Assigned Task | Deliverable | Deadline | Status |
 |---|---|---|---|---|---|
-| 1 | Amir (`Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo`) | Project Management, Repo & Board Setup, Cover Page, Reference Check & Word Format Verification, Research & Writing: HOTS & CS/DE Applications | `README.md`, `documentation/`, `research/hots-computer-science-data-engineering.md`, `report/images/` (2 figures), `references/references.md`, `report/individual-reflections.md` (Member 1), Page 1 Cover, formatted 3-page Word report (`S03-G7.pdf`) | 20 Nov 2026 (Report PDF) | Completed (awaiting submission) |
-| 2 | Jia Xuan (`Seah Jia Xuan`) | Speaker Experience, Industry Talk Summary, Research & Writing: Mathematical & Scientific Thinking | `research/mathematical-thinking.md`, `research/scientific-thinking.md`, `references/references.md` (OECD, NRC), `report/individual-reflections.md` (Member 2), Speaker Experience, Industry Talk & Topic sections in Word report | 20 Nov 2026 (Report PDF) | Completed in Word & Git (`research/speaker-experience.md` pending Git sync) |
-| 3 | Amni (`Nur Amni Najiha binti Nor Hizam`) | Research & Writing: Creative Thinking | Creative Thinking & Member 3 reflection in Word report; `research/creative-thinking.md`, `references/references.md`, `report/individual-reflections.md` (Member 3) | 20 Nov 2026 (Report PDF) | Completed in Word (Git Markdown & Log Activity sync pending) |
-| 4 | Siti (`Siti Nuraishah binti Mohd Hatta`) | Research & Writing: Critical Thinking (+ Topic 3 Case Study upload) | `research/critical-thinking.md`, Critical Thinking & Member 4 reflection in Word report, `report/individual-reflections.md` (Member 4), `S03-G7_GOOGLE_FLU_TRENDS.pdf` (Topic 3, due 19 Nov 2026) | 20 Nov 2026 (Report PDF) | Completed in Word & Git (Member 4 `individual-reflections.md` & `references.md` sync pending) |
-| 5 | Group / TBD | Final Submissions: UTM e-Learning (`S03-G7.pdf`), GitHub PDF Upload, LinkedIn Post & Course Submission Page | `S03-G7.pdf` on UTM e-Learning (20 Nov 2026); `S03-G7.pdf` in `s3-g07`, LinkedIn post & submission-page receipt (27 Nov 2026) | 20 Nov 2026 / 27 Nov 2026 | Pending submission (assignee TBD) |
+| 1 | Amir (`Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo`) | Project Management, Repo & Board Setup, Cover Page, Reference Check & Word Format Verification, Research & Writing: HOTS & CS/DE Applications | `README.md`, `documentation/`, `research/hots-computer-science-data-engineering.md`, `report/images/` (2 figures), `references/references.md`, `report/individual-reflections.md` (Member 1), Page 1 Cover, formatted 3-page report ([`report/S03-G7.pdf`](../report/S03-G7.pdf)) | 20 Nov 2026 (Report PDF) | Completed & submitted |
+| 2 | Jia Xuan (`Seah Jia Xuan`) | Speaker Experience, Industry Talk Summary, Research & Writing: Mathematical & Scientific Thinking | `research/mathematical-thinking.md`, `research/scientific-thinking.md`, `references/references.md` (OECD, NRC), `report/individual-reflections.md` (Member 2), Speaker Experience, Industry Talk & Topic sections in Word report | 20 Nov 2026 (Report PDF) | Completed & submitted |
+| 3 | Amni (`Nur Amni Najiha binti Nor Hizam`) | Research & Writing: Creative Thinking | Creative Thinking & Member 3 reflection in Word report; `research/creative-thinking.md`, `references/references.md`, `report/individual-reflections.md` (Member 3) | 20 Nov 2026 (Report PDF) | Completed & submitted |
+| 4 | Siti (`Siti Nuraishah binti Mohd Hatta`) | Research & Writing: Critical Thinking (+ Topic 3 Case Study upload) | `research/critical-thinking.md`, Critical Thinking & Member 4 reflection in Word report, `report/individual-reflections.md` (Member 4), `S03-G7_GOOGLE_FLU_TRENDS.pdf` (Topic 3, due 19 Nov 2026) | 20 Nov 2026 (Report PDF) | Completed & submitted |
+| 5 | Group | Final Submissions: UTM e-Learning (`S03-G7.pdf`), GitHub PDF Upload, LinkedIn Post & Course Submission Page | [`report/S03-G7.pdf`](../report/S03-G7.pdf) submitted on UTM e-Learning (20 Nov 2026) & uploaded to GitHub; LinkedIn post & submission-page receipt (27 Nov 2026) | 20 Nov 2026 / 27 Nov 2026 | UTM e-Learning & GitHub PDF done; LinkedIn + submission link pending (27 Nov) |
 
 ## Task Details
 
@@ -44,7 +44,7 @@
 ## Additional Responsibilities
 
 - **Submission Milestones (5.00 pm MYT):**
-  - **19 Nov 2026:** Topic 3 Case-study task (`S03-G7_GOOGLE_FLU_TRENDS.pdf`).
-  - **20 Nov 2026:** Export and upload `S03-G7.pdf` (max 3 pages) to UTM e-Learning (assignee TBD).
-  - **27 Nov 2026:** Upload `S03-G7.pdf` to GitHub (`s3-g07`), publish LinkedIn post, and submit both links on the course submission page (assignee TBD; confirm repo visibility meets public-link requirement).
+  - **19 Nov 2026:** Topic 3 Case-study task (`S03-G7_GOOGLE_FLU_TRENDS.pdf`) *(submitted)*.
+  - **20 Nov 2026:** Export and upload [`report/S03-G7.pdf`](../report/S03-G7.pdf) (max 3 pages) to UTM e-Learning *(submitted)*.
+  - **27 Nov 2026:** Upload [`report/S03-G7.pdf`](../report/S03-G7.pdf) to GitHub (`s3-g07`), publish LinkedIn post, and submit both links on the course submission page (confirm repo visibility meets public-link requirement).
 - **Repository & Board Sync:** All members ensure `README.md` Log Activity, `research/*.md`, `report/individual-reflections.md`, `references/references.md`, and `S3-G07 Project Board` cards match the finalized Word report.
